@@ -2,6 +2,8 @@
   "id": "my-new-module",
   "title": "Hillstone",
   "version": "1.0.0",
+  "manifest": "https://github.com/nerdynamazu/HIllstone/blob/main/module.json",
+  "download": "https://github.com/nerdynamazu/HIllstone/archive/refs/tags/yes.zip",
   "compatibility": {
     "minimum": "14",
     "verified": "14"
