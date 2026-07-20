@@ -1,0 +1,15 @@
+2026/07/19-18:55:41.202 7768 Recovering log #16
+2026/07/19-18:55:41.208 7768 Delete type=0 #16
+2026/07/19-18:55:41.208 7768 Delete type=3 #14
+2026/07/19-19:09:06.928 13ac Level-0 table #21: started
+2026/07/19-19:09:06.933 13ac Level-0 table #21: 115974 bytes OK
+2026/07/19-19:09:06.935 13ac Delete type=0 #19
+2026/07/19-19:09:06.936 13ac Manual compaction at level-0 from '!adventures!71eoqIU4L8RbxUGl' @ 72057594037927935 : 1 .. '!adventures!71eoqIU4L8RbxUGl' @ 0 : 0; will stop at (end)
+2026/07/19-19:09:06.936 13ac Manual compaction at level-1 from '!adventures!71eoqIU4L8RbxUGl' @ 72057594037927935 : 1 .. '!adventures!71eoqIU4L8RbxUGl' @ 0 : 0; will stop at '!adventures!71eoqIU4L8RbxUGl' @ 2 : 1
+2026/07/19-19:09:06.936 13ac Compacting 1@1 + 1@2 files
+2026/07/19-19:09:06.945 13ac Generated table #22@1: 1 keys, 115974 bytes
+2026/07/19-19:09:06.945 13ac Compacted 1@1 + 1@2 files => 115974 bytes
+2026/07/19-19:09:06.949 13ac compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/07/19-19:09:06.949 13ac Delete type=2 #9
+2026/07/19-19:09:06.950 13ac Delete type=2 #21
+2026/07/19-19:09:06.990 13ac Manual compaction at level-1 from '!adventures!71eoqIU4L8RbxUGl' @ 2 : 1 .. '!adventures!71eoqIU4L8RbxUGl' @ 0 : 0; will stop at (end)

@@ -1,0 +1,1285 @@
+{
+  "name": "Trial of Order",
+  "navigation": false,
+  "thumb": "nue/defaultscene/thumb.webp",
+  "width": 4002,
+  "height": 3002,
+  "padding": 0.5,
+  "shiftX": 0,
+  "shiftY": 0,
+  "initial": {
+    "x": null,
+    "y": null,
+    "scale": null
+  },
+  "initialLevel": "defaultLevel0000",
+  "grid": {
+    "type": 1,
+    "size": 100,
+    "style": "dashedLines",
+    "thickness": 1,
+    "color": "#000000",
+    "alpha": 0.55,
+    "distance": 1,
+    "units": ""
+  },
+  "tokenVision": false,
+  "fog": {
+    "mode": 0,
+    "colors": {
+      "explored": null,
+      "unexplored": null
+    }
+  },
+  "environment": {
+    "darknessLevel": 0,
+    "darknessLock": false,
+    "globalLight": {
+      "enabled": false,
+      "alpha": 0.5,
+      "bright": false,
+      "color": null,
+      "coloration": 1,
+      "luminosity": 0,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "cycle": true,
+    "base": {
+      "hue": 0,
+      "intensity": 0.4,
+      "luminosity": -0.3,
+      "saturation": 0.1,
+      "shadows": 0.05
+    },
+    "dark": {
+      "hue": 0.7138888888888889,
+      "intensity": 0,
+      "luminosity": 0,
+      "saturation": 0,
+      "shadows": 0
+    }
+  },
+  "transition": {
+    "type": "glitch",
+    "duration": 3300,
+    "activeOnly": false
+  },
+  "drawings": [],
+  "tokens": [],
+  "levels": [
+    {
+      "_id": "defaultLevel0000",
+      "name": "Foundry Virtual Tabletop",
+      "elevation": {
+        "bottom": 0,
+        "top": 4
+      },
+      "background": {
+        "color": "#25070d",
+        "src": "assets/the-giants-cave-v0-5mghn4w054xd1.webp",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "foreground": {
+        "src": "assets/the-giants-cave-v0-5mghn4w054xd1.webp",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "fog": {
+        "src": null
+      },
+      "textures": {
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "fill",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0
+      },
+      "visibility": {
+        "levels": []
+      },
+      "sort": 0,
+      "flags": {}
+    }
+  ],
+  "lights": [
+    {
+      "elevation": 2,
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "negative": false,
+        "priority": 1,
+        "alpha": 0.6,
+        "angle": 360,
+        "color": "#d29256",
+        "coloration": 1,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": "energy",
+          "speed": 3,
+          "intensity": 3,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "bright": 2,
+        "dim": 9.2
+      },
+      "name": "Ambient Light (2)",
+      "_id": "v65zNNww4ThRXNm0",
+      "x": 4100,
+      "y": 2900,
+      "rotation": 0,
+      "locked": false,
+      "flags": {}
+    },
+    {
+      "elevation": 0,
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "walls": false,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.95,
+        "angle": 360,
+        "color": "#de843b",
+        "coloration": 1,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "bright": 4.75,
+        "dim": 9.5
+      },
+      "name": "Ambient Light",
+      "_id": "ZUKMs1NxjHzZZgjS",
+      "x": 2750,
+      "y": 4150,
+      "rotation": 0,
+      "locked": false,
+      "flags": {}
+    }
+  ],
+  "notes": [],
+  "sounds": [],
+  "regions": [],
+  "tiles": [],
+  "walls": [
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        3388,
+        2375,
+        3263,
+        2625
+      ],
+      "_id": "1fypOtxjWmsdUp6X"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        3263,
+        2625,
+        3225,
+        2850
+      ],
+      "_id": "P2cjC5UxsOxlZcyp"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        3250,
+        3100,
+        3225,
+        2850
+      ],
+      "_id": "nsxMlgBWd8oKTySJ"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        3400,
+        3388,
+        3250,
+        3100
+      ],
+      "_id": "nftrKU8BFXaseTej"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        3400,
+        3388,
+        3538,
+        3525
+      ],
+      "_id": "6RCAJEOOmeg6WUiR"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        3538,
+        3525,
+        3700,
+        3638
+      ],
+      "_id": "Te6zpzxa4K7iU5ZJ"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        3700,
+        3638,
+        3850,
+        3700
+      ],
+      "_id": "cd2jV0xtwPSmV9kp"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        3850,
+        3700,
+        3950,
+        3700
+      ],
+      "_id": "SIL5EgXgZ1Zq4CCz"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        3950,
+        3700,
+        3963,
+        3788
+      ],
+      "_id": "LBfIjtv0mmjDTUB4"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        3963,
+        3788,
+        4000,
+        3800
+      ],
+      "_id": "ybVTM8zZAGEiTKcQ"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        4000,
+        3800,
+        4188,
+        3800
+      ],
+      "_id": "Y9pQxUCOd2EDOoTX"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        4188,
+        3800,
+        4238,
+        3788
+      ],
+      "_id": "XWhN60XEissZsCGp"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        4238,
+        3788,
+        4250,
+        3700
+      ],
+      "_id": "dydWoLCIYar5X77m"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        4250,
+        3700,
+        4350,
+        3700
+      ],
+      "_id": "dylWXx2tfl4PTAh7"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        4350,
+        3700,
+        4463,
+        3650
+      ],
+      "_id": "Oww2hAcvoEIo0lfF"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        4463,
+        3650,
+        4575,
+        3588
+      ],
+      "_id": "UJ9NGVdX5iYBXIao"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        4575,
+        3588,
+        4738,
+        3450
+      ],
+      "_id": "U7fz9ZeiF8T5054E"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        4738,
+        3450,
+        4888,
+        3238
+      ],
+      "_id": "r9s47nksZsxO2qnG"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        4888,
+        3238,
+        4950,
+        3050
+      ],
+      "_id": "aVFvFas4pkMMzduo"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        4950,
+        3050,
+        4963,
+        2888
+      ],
+      "_id": "Iot7pGzATa86UViG"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        4963,
+        2888,
+        4950,
+        2688
+      ],
+      "_id": "qmM88xN7FIhw9wzb"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        4950,
+        2688,
+        4900,
+        2525
+      ],
+      "_id": "seOFU8mh5CMcGCPh"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        4900,
+        2525,
+        4813,
+        2375
+      ],
+      "_id": "MiK0rlFanPb1LM3h"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        4813,
+        2375,
+        4688,
+        2225
+      ],
+      "_id": "Hoc2vA2EBkTri1ST"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        4688,
+        2225,
+        4563,
+        2138
+      ],
+      "_id": "uVzYvCmxttWMhQGA"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        4563,
+        2138,
+        4438,
+        2075
+      ],
+      "_id": "UF5ycLuXOdqXkTnR"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        4438,
+        2075,
+        4375,
+        2050
+      ],
+      "_id": "UJffge8TEKqKMU8R"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        4375,
+        2050,
+        4350,
+        2075
+      ],
+      "_id": "mSE5zLRAc8yxpnTR"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        4350,
+        2075,
+        4350,
+        2225
+      ],
+      "_id": "QaKlx4PorxwKdAz4"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        4350,
+        2225,
+        4300,
+        2238
+      ],
+      "_id": "arcwaB2f0TbBg5zE"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        4300,
+        2238,
+        3850,
+        2238
+      ],
+      "_id": "iVox49k7JqtCKl0a"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        3850,
+        2238,
+        3838,
+        2225
+      ],
+      "_id": "4j1KIdFPc8OjlTEW"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        3838,
+        2225,
+        3838,
+        2088
+      ],
+      "_id": "aUODmMiM2Bp9tNy3"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        3838,
+        2088,
+        3850,
+        2063
+      ],
+      "_id": "ejOP1AiTdTuzXS51"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        3850,
+        2063,
+        3825,
+        2038
+      ],
+      "_id": "eQQd52qHTWuDnXnH"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        3825,
+        2038,
+        3675,
+        2113
+      ],
+      "_id": "WIHp1SPpFLdAEZEk"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        3675,
+        2113,
+        3550,
+        2200
+      ],
+      "_id": "uy1Z0Urh5cKtjHgX"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        3550,
+        2200,
+        3463,
+        2288
+      ],
+      "_id": "G9WaRIVW8MnRn9pw"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        3463,
+        2288,
+        3388,
+        2375
+      ],
+      "_id": "wxs3YZRf9LN3ZUJC"
+    }
+  ],
+  "playlist": null,
+  "playlistSound": null,
+  "journal": null,
+  "journalEntryPage": null,
+  "weather": "",
+  "folder": null,
+  "flags": {},
+  "navName": "",
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1783808162882,
+    "modifiedTime": 1784501507315,
+    "lastModifiedBy": "8sQPT9Td4b22bPrW",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "test",
+      "uuid": "Scene.NUEDEFAULTSCENE0",
+      "coreVersion": "14.365",
+      "systemId": "dnd5e",
+      "systemVersion": "5.3.3"
+    }
+  },
+  "ownership": {
+    "default": 0
+  }
+}
